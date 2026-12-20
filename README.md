@@ -1,49 +1,55 @@
-# PortfolioExample_WorX_ENGINEER-CLASS
-week9終盤以降で用いる、ポートフォリオ用GitHubの例です
+# 衣装予報
 
 ## アプリ概要
-例：Next.jsとSupabaseを用いたブログアプリです。  
-↑  
-面接官が一目で分かるように、使用技術とアプリ概要を端的に記述しましょう。
+
+Next.jsとSupabase、Gemini APIを用いて、天気・気温・降水確率などの情報をもとに、AIがその日に適した服装を提案するWebアプリです。
+
+「今日何を着ればいいか分からない」という悩みを解決することを目的としています。
 
 ## サイトイメージ
-メインページの画像を貼れると良いです。
 
-![アプリ画面](https://github.com/aihat9161/PortfolioExample_WorX_ENGINEER-CLASS/blob/f72a921271bddc8d47744118a0838061c302a9d7/docs/%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%BB%E5%83%8F.jpg?raw=true)
+ホーム画面の画像を掲載予定です。
 
 ## サイトURL
 
-デプロイした後のアプリのメインページURLを貼りましょう。  
-https://blogapp-forlecture.vercel.app/
-
-
-「画面中部のゲストログインボタンから、メールアドレスとパスワードを入力せずにログインできます。」といった仕様を作れれば、面接官も試しやすいと思います。
+アプリをデプロイした後のURLを掲載予定です。
 
 ## 使用技術
-- フロントエンド：Next.js 15.3
-- バックエンド：Next.js 15.3、~Python 3.13.3（FastAPI0.115.12）~
-- データベース：Supabase
+
+- フロントエンド：Next.js（React）、TypeScript
+- バックエンド：Next.js
+- データベース：PostgreSQL（Supabase）
+- 認証：Supabase Auth
+- 天気情報：Open-Meteo API
+- AI：Google Gemini API
 - デプロイ：Vercel
 - バージョン管理：Git、GitHub
-- テスト・デバッグ：DevTools（Chrome）
-- CI/CD：GitHub Actions（ESLint）
-
-※箇条書きは「-」のあとに空白を入れて本文を始めることで可能です。
+- 開発環境：VS Code
 
 ## 設計ドキュメント
-[要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1yBssPgoUI_8TMwVZA2hWOLQj3-l7oirLB2FQ1YJgCww/edit?usp=sharing)
 
-詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。（[こちらからアクセス](./docs)）
+詳細設計時のワイヤーフレーム、ER図、ワークフロー図の画像はdocsディレクトリに格納しています。
 
-※[]の中に表示文を書き、その後ろで()の中にURLを入れればハイパーリンク化できます。
+[こちらからアクセス](docs/)
 
 ## 機能一覧
-- ユーザー登録、ログイン機能（メールアドレスとGoogleアカウント）
-- ブログ投稿機能
-- チャットボット機能
-  - Gemini 2.0 flashモデルを使用
 
-※空白を2つ開けて「-」から始めることで、箇条書きが2段目になります。三段目は空白を4つ開ければ可能です。
+- 地域設定機能
+- 天気情報取得機能
+- 最高気温・最低気温表示機能
+- 朝・昼・夜の気温表示機能
+- AIによる服装提案機能
+  - Gemini APIを使用
+- AIによる提案理由表示機能
+- 降水確率表示機能
+- お気に入り地域管理機能
+  - お気に入り地域の登録
+  - お気に入り地域の取得
+  - お気に入り地域の削除
+- ユーザー認証機能
+  - 新規登録
+  - ログイン
+  - ログアウト
 
 ## テスト・修正の設計及び実施書
 [テスト・修正の設計及び実施書_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1ph7XaLu4a2k_kDBEpj_ySTBPETJvg5143ZMk5G90DUA/edit?usp=sharing)
