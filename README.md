@@ -12,7 +12,7 @@ Next.jsとSupabase、Gemini APIを用いて、天気・気温・降水確率な�
 
 ## サイトURL
 
-アプリをデプロイした後のURLを掲載予定です。
+https://ishou-yohou.vercel.app/
 
 ## 使用技術
 
